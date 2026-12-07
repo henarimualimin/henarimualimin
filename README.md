@@ -17,7 +17,6 @@
 - 🌱 Learning: advanced automation, bug bounty hunting, AI video pipelines
 - 💻 Specialize in **Python & Node.js** — bots, scrapers, APIs, automation
 - 📍 Ponorogo, Jawa Timur, Indonesia
-- ⚡ Fun fact: I automate everything that moves — if it's repetitive, I bot it.
 
 ## 🛠️ Tech Stack
 
