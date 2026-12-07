@@ -13,7 +13,7 @@
 
 ## 👾 About Me
 
-- 🔭 Currently building: **Sains Mistery automation** (Facebook Reels + YouTube Shorts, fully automated) & a community crypto buy/sell bot
+- 🔭 Currently building: a community crypto buy/sell bot & automation tools
 - 🌱 Learning: advanced automation, bug bounty hunting, AI video pipelines
 - 💻 Specialize in **Python & Node.js** — bots, scrapers, APIs, automation
 - 📍 Ponorogo, Jawa Timur, Indonesia
@@ -62,8 +62,10 @@
 
 ## 🌐 Connect with me
 
-[![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white&style=for-the-badge)](https://x.com/shibavax_one)
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white&style=for-the-badge)](https://tiktok.com/@airdropfetch)
+[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white&style=for-the-badge)](https://tiktok.com/@airdropdiggerid)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](http://t.me/airdropdiggerid)
+[![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white&style=for-the-badge)](https://x.com/airdropdigger_)
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white&style=for-the-badge)](https://youtube.com/@bungdroidid)
 
 ---
 <p align="center">
