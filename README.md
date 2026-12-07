@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=henarimualimin&icon=2&color=6" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=henarimualimin&color=blueviolet&style=flat-square" alt="profile views" />
   <img src="https://img.shields.io/github/followers/henarimualimin?style=for-the-badge&logo=github&color=6e40c9" alt="followers" />
 </p>
 
@@ -42,15 +42,14 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=henarimualimin&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&show_icons=true" alt="github stats" />
+  <img src="https://github-stats-alpha.vercel.app/api?username=henarimualimin&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&show_icons=true" alt="github stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=henarimualimin&theme=tokyonight&hide_border=false" alt="github streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=henarimualimin&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact&langs_count=8" alt="top languages" />
 </p>
 
-## 🏆 GitHub Trophies
+## 📈 Contribution Chart
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=henarimualimin&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="github trophies" />
+  <img src="https://ghchart.rshah.org/6e40c9/henarimualimin" alt="contribution chart" />
 </p>
 
 ## 🐍 Watch the snake eat my contributions
